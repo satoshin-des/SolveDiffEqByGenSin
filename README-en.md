@@ -1,3 +1,5 @@
+|Japanese|[Engilish](https://github.com/satoshin-des/SolveDiffEqByGenSin/README-en.md)
+
 # SolveDiffEqByGenSin
 
 This repository is Python and SageMath sources for my paper "roposal for a Framework to Derive an Exact Solution of Nonlinear Differential Equations from Closed Curves Without Self-Crossings".
