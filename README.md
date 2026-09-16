@@ -7,7 +7,7 @@ This repository is Python and SageMath sources for my paper "roposal for a Frame
 Please clone this repository.
 
 ```sh
-git clone 
+git clone https://github.com/satoshin-des/SolveDiffEqByGenSin.git
 ```
 
 ## Environment
