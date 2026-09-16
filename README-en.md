@@ -1,4 +1,4 @@
-|Japanese|[Engilish](https://github.com/satoshin-des/SolveDiffEqByGenSin/README-en.md)
+|[Japanese](README.md)|[Engilish](README-en.md)
 
 # SolveDiffEqByGenSin
 
